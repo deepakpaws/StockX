@@ -1,0 +1,5 @@
+{
+  "name": "StockX",
+  "description": "An AI-powered web application that uses chart strategies to provide daily trading alerts for Nifty and Bank Nifty futures and options, including entry points, stop loss, and exit points.",
+  "requestFramePermissions": []
+}
