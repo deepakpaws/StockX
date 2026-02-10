@@ -1,0 +1,2 @@
+# StockX
+My Trading Companion
